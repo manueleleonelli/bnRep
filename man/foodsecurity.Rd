@@ -5,7 +5,7 @@
 \alias{foodsecurity}
 \title{foodsecurity Bayesian Network}
 \format{
-A discrete Bayesian network modelling a food security scenario. Probabilities were given within the referenced paper. The vertices are:
+A Gaussian Bayesian network modelling a food security scenario. Probabilities were given within the referenced paper. The vertices are:
 \describe{
 \item{Cost}{}
 \item{EducationalAttainment}{}
